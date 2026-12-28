@@ -1,0 +1,10 @@
+   [wrap-file]
+   directory = xcb-errors-meson-shim-0.1.0
+   source_url = https://github.com/florescu-theodor-n4h/xcb-errors-meson-shim/releases/download/v0.1.0/xcb-errors-meson-shim-v0.1.0.zip
+   source_filename = xcb-errors-meson-shim-v0.1.0.zip
+   source_hash = REPLACE_WITH_REAL_SHA256
+
+   [provide]
+   xcb-errors = xcb_errors_dep
+
+
